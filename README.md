@@ -1,3 +1,12 @@
+Medical Report Processing System
+
+A full-stack app that validates, de-duplicates and stores blood-test (CBC) CSV files, then flags results that need review.
+
+- **Backend:** Python, FastAPI, SQLAlchemy, MySQL
+- **Frontend:** React
+- **Duplicates:** SHA-256 hashes of files and of normalised rows
+- **Flags:** abnormal values, sudden changes between visits, and conflicting same-day results from different machines
+  
 # Assumptions
 
 - CSV files fit into memory for this assignment scope
