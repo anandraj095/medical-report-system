@@ -1,4 +1,4 @@
-Medical Report Processing System
+# Medical Report Processing System
 
 A full-stack app that validates, de-duplicates and stores blood-test (CBC) CSV files, then flags results that need review.
 
